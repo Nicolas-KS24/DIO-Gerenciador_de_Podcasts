@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "Nintendo Switch",
+    "genre": "RPG",
+    "releaseYear": 2023,
+    "developer_internal_code": "DEV-NINT-001"
+  },
+  {
+    "id": "2",
+    "title": "Elden Ring",
+    "platform": "PC",
+    "genre": "RPG",
+    "releaseYear": 2022,
+    "developer_internal_code": "DEV-FROM-992"
+  },
+  {
+    "id": "3",
+    "title": "Cyberpunk 2077",
+    "platform": "PC",
+    "genre": "FPS",
+    "releaseYear": 2020,
+    "developer_internal_code": "DEV-CDPR-404"
+  },
+  {
+    "id": "4",
+    "title": "LEGO Jurassic World",
+    "platform": "PS4",
+    "genre": "Aventura",
+    "releaseYear": 2015,
+    "developer_internal_code": "DEV-TTG-045"
+  },
+  {
+    "id": "5",
+    "title": "LEGO Pirates of the Caribbean",
+    "platform": "Xbox 360",
+    "genre": "Aventura",
+    "releaseYear": 2011,
+    "developer_internal_code": "DEV-TTG-012"
+  },
+  {
+    "id": "6",
+    "title": "LEGO Star Wars: The Skywalker Saga",
+    "platform": "PS5",
+    "genre": "Aventura",
+    "releaseYear": 2022,
+    "developer_internal_code": "DEV-TTG-108"
+  },
+  {
+    "id": "7",
+    "title": "LEGO Marvel Super Heroes",
+    "platform": "PC",
+    "genre": "Aventura",
+    "releaseYear": 2013,
+    "developer_internal_code": "DEV-TTG-029"
+  },
+  {
+    "id": "8",
+    "title": "Hollow Knight",
+    "platform": "PC",
+    "genre": "Indie",
+    "releaseYear": 2017,
+    "developer_internal_code": "DEV-TEAMCHERRY-01"
+  },
+  {
+    "id": "9",
+    "title": "Hades",
+    "platform": "Nintendo Switch",
+    "genre": "Indie",
+    "releaseYear": 2020,
+    "developer_internal_code": "DEV-SUPERGIANT-88"
+  },
+  {
+    "id": "10",
+    "title": "Celeste",
+    "platform": "PC",
+    "genre": "Indie",
+    "releaseYear": 2018,
+    "developer_internal_code": "DEV-EXTREMEOK-33"
+  },
+  {
+    "id": "11",
+    "title": "Stardew Valley",
+    "platform": "Android",
+    "genre": "Indie",
+    "releaseYear": 2016,
+    "developer_internal_code": "DEV-CONCERNEDAPE-0"
+  },
+  {
+    "id": "12",
+    "title": "Outer Wilds",
+    "platform": "PS4",
+    "genre": "Indie",
+    "releaseYear": 2019,
+    "developer_internal_code": "DEV-MOBIUS-777"
+  }
+]
